@@ -1,11 +1,11 @@
 <Configuration>
   <MappedFolders>
     <MappedFolder>
-      <HostFolder>C:\GitHub\scloud\Windows-Sandbox\win32-automated</HostFolder>
+      <HostFolder>C:\GitHub\FlorianSLZ\Diverses\scloud\Windows-Sandbox\win32-automated</HostFolder>
       <ReadOnly>true</ReadOnly>
     </MappedFolder>
     <MappedFolder>
-      <HostFolder>C:\GitHub\scloud\intune-win32-deployment</HostFolder>
+      <HostFolder>C:\GitHub\FlorianSLZ\Diverses\scloud\intune-win32-deployment</HostFolder>
       <ReadOnly>false</ReadOnly>
     </MappedFolder>
   </MappedFolders>

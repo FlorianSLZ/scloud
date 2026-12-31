@@ -1,7 +1,7 @@
 <Configuration>
   <MappedFolders>
     <MappedFolder>
-      <HostFolder>C:\GitHub\scloud\Windows-Sandbox\CallFlowDoku</HostFolder>
+      <HostFolder>C:\GitHub\FlorianSLZ\Diverses\scloud\Windows-Sandbox\CallFlowDoku</HostFolder>
       <ReadOnly>true</ReadOnly>
     </MappedFolder>
   </MappedFolders>
